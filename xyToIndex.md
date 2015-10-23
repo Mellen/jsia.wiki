@@ -4,4 +4,4 @@ Returns the index in the [ImageData](https://developer.mozilla.org/en/docs/Web/A
     jsia.xyToIndex(402, 663, 1024);
     //2717256
 
-This is not a sanity checked index. Check the output before you try and get the data to make sure it is within the bounds of the array.
+> **This is not a sanity checked index. Check the output before you try and get the data to make sure it is within the bounds of the array.**
