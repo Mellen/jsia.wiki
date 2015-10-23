@@ -5,5 +5,5 @@ jsia is a library of JavaScript image analysis functions.
 ## function listing
 
 * [[getImageDataFromImg|getImageDataFromImg]]
-* indexToXY
+* [[indexToXY|indexToXY]]
 * xyToIndex
