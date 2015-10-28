@@ -9,3 +9,4 @@ jsia is a library of JavaScript image analysis functions.
 * [[xyToIndex|xyToIndex]]
 * [[imageDataToGreyScale|imageDataToGreyScale]]
 * [[invertPixelColour|invertPixelColour]]
+* [[imageDataInvertedColour|imageDataInvertedColour]]
