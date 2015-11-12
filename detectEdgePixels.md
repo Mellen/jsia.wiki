@@ -8,4 +8,5 @@ The number input is the minimum difference between two pixel colour values (0 - 
 The output is a black and white image, where the edge pixels are white.
 
     jsia.detectEdgePixels(imageData, 16);
-    //detects pixels where the contrast between a pixel and its neighbour is at least 16
+    //detects pixels where the contrast between a pixel 
+    //and its neighbour is at least 16.
