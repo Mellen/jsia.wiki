@@ -12,15 +12,15 @@ The callback takes no arguments and returns nothing.
 
      function capture()
      {
-	 canvas.width = vid.clientWidth;
-	 canvas.height = vid.clientHeight;
+        canvas.width = vid.clientWidth;
+        canvas.height = vid.clientHeight;
 	     
-	 ctx.drawImage(vid, 0, 0);
+        ctx.drawImage(vid, 0, 0);
 	 
-	 var data = ctx.getImageData(0, 0, vid.clientWidth, vid.clientHeight);
+        var data = ctx.getImageData(0, 0, vid.clientWidth, vid.clientHeight);
 
-	 var edges = jsia.detectEdgePixels(data, 32);
-	 ctx.putImageData(edges, 0, 0);
+        var edges = jsia.detectEdgePixels(data, 32);
+        ctx.putImageData(edges, 0, 0);
      }
 
      jsia.setupVideoCallback(vid, capture, 10);
