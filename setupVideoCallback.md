@@ -1,4 +1,4 @@
-Takes a [video element](), a callback and a number.
+Takes a [video element](), a callback and a number.  
 Returns nothing.
 
 The number is the time, in milliseconds, between frames.
