@@ -24,7 +24,7 @@ The callback takes no arguments and returns nothing.
      }
 
      jsia.setupVideoCallback(vid, capture, 10);
-     //Sets up the capture function to be called every ten seconds
+     //Sets up the capture function to be called every ten milliseconds
      //to read the information of the current video from in the vid object.
      //(The capture function takes the image data, detects the edge pixels
      //and then displays them on the canvas.)
