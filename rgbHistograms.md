@@ -16,19 +16,23 @@ JS
     var ctx = canv.getContext('2d');
     var imgData = jsia.getImageDataFromImg(img);
     var histograms = jsia.rgbHistograms(imgData);
-    var items = [{hg:histograms.red, colour:'#ff0000'}, {hg:histograms.green, colour:'#00ff00'}, {hg:histograms.blue, colour:'#0000ff'}];
+    var items = [
+                 {hg:histograms.red, colour:'#ff0000'}, 
+                 {hg:histograms.green, colour:'#00ff00'}, 
+                 {hg:histograms.blue, colour:'#0000ff'}
+                ];
     
     for(var i = 0; i < 3; i++)
     {
         var histogram = items[i].hg;
         var colour = items[i].colour;
         var xOffset = i*imgData.width;
-	ctx.strokeStyle = colour;
+        ctx.strokeStyle = colour;
         for(var x = 0; x < 255; x++)
         {
             context.beginPath();
-	    context.moveTo(x+xOffset, 0);
-	    context.lineTo(x+xOffset, item.hg[x]);
-	    context.stroke();
+            context.moveTo(x+xOffset, 0);
+            context.lineTo(x+xOffset, item.hg[x]);
+            context.stroke();
         }
     }
