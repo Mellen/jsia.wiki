@@ -26,7 +26,7 @@ JS
     {
         var histogram = items[i].hg;
         ctx.strokeStyle = items[i].colour;
-        var xOffset = i*imgData.width;
+        var xOffset = i*255;
         for(var x = 0; x < 255; x++)
         {
             context.beginPath();
