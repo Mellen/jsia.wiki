@@ -1,4 +1,4 @@
-Takes an `[ImageData](https://developer.mozilla.org/en/docs/Web/API/ImageData)` object.  
+Takes an [`ImageData`](https://developer.mozilla.org/en/docs/Web/API/ImageData) object.  
 Returns an object that has three arrays that represent histograms for the red, green and blue channels.
 
 For example:
@@ -25,9 +25,8 @@ JS
     for(var i = 0; i < 3; i++)
     {
         var histogram = items[i].hg;
-        var colour = items[i].colour;
+        ctx.strokeStyle = items[i].colour;
         var xOffset = i*imgData.width;
-        ctx.strokeStyle = colour;
         for(var x = 0; x < 255; x++)
         {
             context.beginPath();
