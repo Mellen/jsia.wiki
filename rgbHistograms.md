@@ -4,11 +4,13 @@ Returns an object that has three arrays that represent histograms for the red, g
 For example:
 
 HTML
+
     <img src="example.png" id="exampleImage">
     <canvas id="exampleCanvas" height="300" width="900"></canvas>
     <script src="jsia.js" type="text/javascript"></script>
 
 JS
+
     var img = document.getElementById('exampleImage');
     var canv = document.getElementById('exampleCanvas');
     var ctx = canv.getContext('2d');
