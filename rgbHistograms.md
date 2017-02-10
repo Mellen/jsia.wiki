@@ -32,7 +32,7 @@ JS
         {
             context.beginPath();
             context.moveTo(x+xOffset, 0);
-            context.lineTo(x+xOffset, item.hg[x]);
+            context.lineTo(x+xOffset, histogram[x]);
             context.stroke();
         }
     }
