@@ -6,7 +6,7 @@ Returns an [`Array`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Ref
 - The second number is the shortest you want a region to be (for example to filter out individual pixels that have been detected as edges)
 - The third number is the maximum distance between two pixels that means they're in the same region.
 
-The output is an array of arrays of point like objects (e.g. `{x:0, y:0}`). Each array is a collection of the points for a particular region.
+The output is an array of arrays of point like objects (e.g. `{x:0, y:0}`). Each array is a collection of the points for the border of a particular region.
 
 ## Example
 ``` javacsript
