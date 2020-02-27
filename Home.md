@@ -4,6 +4,7 @@ jsia is a library of JavaScript image analysis functions.
 
 ## function listing
 
+* [[lineDetection|lineDetection]]
 * [[detectEdgePixels|detectEdgePixels]]
 * [[getImageDataFromImg|getImageDataFromImg]]
 * [[imageDataInvertedColour|imageDataInvertedColour]]
